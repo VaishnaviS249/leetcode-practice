@@ -59,6 +59,7 @@
 | [0283-move-zeroes](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
 | [0313-super-ugly-number](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0313-super-ugly-number) |
+| [0658-find-k-closest-elements](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [1254-number-of-closed-islands](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1254-number-of-closed-islands) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -89,6 +90,7 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
+| [0658-find-k-closest-elements](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -112,6 +114,7 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0164-maximum-gap) |
+| [0658-find-k-closest-elements](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2747-count-zero-request-servers](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2747-count-zero-request-servers) |
@@ -161,6 +164,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0658-find-k-closest-elements](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/VaishnaviS249/leetcode-practice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
@@ -172,10 +176,12 @@
 | ------- |
 | [0283-move-zeroes](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
+| [0658-find-k-closest-elements](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Sliding Window
 |  |
 | ------- |
+| [0658-find-k-closest-elements](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [2747-count-zero-request-servers](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2747-count-zero-request-servers) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/VaishnaviS249/leetcode-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Database
