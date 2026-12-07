@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0013-roman-to-integer) |
 | [0387-first-unique-character-in-a-string](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0771-jewels-and-stones) |
 | [2747-count-zero-request-servers](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2747-count-zero-request-servers) |
 ## Math
@@ -24,6 +25,7 @@
 | [0020-valid-parentheses](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0022-generate-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0389-find-the-difference) |
 | [0709-to-lower-case](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0771-jewels-and-stones) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -117,6 +119,7 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0164-maximum-gap) |
+| [0389-find-the-difference](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0389-find-the-difference) |
 | [0658-find-k-closest-elements](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -146,6 +149,7 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
+| [0389-find-the-difference](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0389-find-the-difference) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/VaishnaviS249/leetcode-practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Bucket Sort
 |  |
