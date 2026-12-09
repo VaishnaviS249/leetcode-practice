@@ -59,6 +59,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0056-merge-intervals) |
 | [0164-maximum-gap](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0164-maximum-gap) |
 | [0283-move-zeroes](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
@@ -118,6 +119,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0056-merge-intervals) |
 | [0164-maximum-gap](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0164-maximum-gap) |
 | [0389-find-the-difference](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0389-find-the-difference) |
 | [0658-find-k-closest-elements](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0658-find-k-closest-elements) |
@@ -228,4 +230,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0387-first-unique-character-in-a-string) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
