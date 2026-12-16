@@ -68,6 +68,7 @@
 | [0658-find-k-closest-elements](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0658-find-k-closest-elements) |
 | [0665-non-decreasing-array](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0665-non-decreasing-array) |
 | [1254-number-of-closed-islands](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1254-number-of-closed-islands) |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -146,6 +147,7 @@
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1254-number-of-closed-islands) |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/VaishnaviS249/leetcode-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/VaishnaviS249/leetcode-practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Bit Manipulation
