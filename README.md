@@ -48,6 +48,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0053-maximum-subarray) |
+| [0120-triangle](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0120-triangle) |
 | [0313-super-ugly-number](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0313-super-ugly-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/VaishnaviS249/leetcode-practice/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -61,6 +62,7 @@
 | [0001-two-sum](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0056-merge-intervals) |
+| [0120-triangle](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0120-triangle) |
 | [0164-maximum-gap](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0164-maximum-gap) |
 | [0283-move-zeroes](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
