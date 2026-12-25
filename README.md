@@ -16,6 +16,7 @@
 | [0013-roman-to-integer](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0050-powx-n) |
 | [0313-super-ugly-number](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0319-bulb-switcher) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2409-count-days-spent-together) |
 | [3886-sum-of-sortable-integers](https://github.com/VaishnaviS249/leetcode-practice/tree/master/3886-sum-of-sortable-integers) |
@@ -243,4 +244,8 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0050-powx-n) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
