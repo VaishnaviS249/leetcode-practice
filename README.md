@@ -9,6 +9,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0771-jewels-and-stones) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2747-count-zero-request-servers) |
 ## Math
 |  |
@@ -30,6 +31,7 @@
 | [0389-find-the-difference](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0389-find-the-difference) |
 | [0709-to-lower-case](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0771-jewels-and-stones) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2409-count-days-spent-together) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/VaishnaviS249/leetcode-practice/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -75,6 +77,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/VaishnaviS249/leetcode-practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2747-count-zero-request-servers](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2747-count-zero-request-servers) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/VaishnaviS249/leetcode-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -237,6 +240,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/VaishnaviS249/leetcode-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Quicksort
 |  |
 | ------- |
