@@ -25,6 +25,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0022-generate-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0387-first-unique-character-in-a-string) |
@@ -63,6 +64,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0014-longest-common-prefix) |
 | [0053-maximum-subarray](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0056-merge-intervals) |
 | [0120-triangle](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0120-triangle) |
@@ -258,4 +260,8 @@
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/VaishnaviS249/leetcode-practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/VaishnaviS249/leetcode-practice/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
